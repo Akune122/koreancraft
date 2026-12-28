@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "koreancraft",
+	"version": "${version}",
+	"name": "KoreanCraft",
+	"description": "Learn Korean vocabulary while you play Minecraft.",
+	"authors": [
+		"Akune122"
+	],
+	"contact": {
+		"sources": "https://github.com/Akune122/koreancraft",
+		"issues": "https://github.com/Akune122/koreancraft/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/koreancraft/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"koreancraft.KoreanCraft"
+		]
+	},
+	"mixins": [
+		"koreancraft.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "koreancraft.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BossHealthOverlayAccessor",
+		"GuiItemRenderStateMixin",
+		"GuiRendererMixin",
+		"HudMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
