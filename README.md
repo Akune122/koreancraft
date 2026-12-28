@@ -1,4 +1,4 @@
-![KoreanCraft](docs/images/banner_title.png)
+![KoreanCraft](docs/images/banners/title.png)
 
 Learn Korean while you play Minecraft. The game stays in English, but the names of blocks, items and creatures appear in Hangul, with the English hidden until you hold a key. Everything you mine, collect or meet becomes a word in your collection.
 
